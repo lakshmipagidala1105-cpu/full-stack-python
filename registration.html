@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>student registration form</title>
+</head>
+<body>
+    <form>
+        <fieldset>
+        <legend>personal information</legend>
+        <label>student name:</label>
+        <input id="student name" name="student name" type="text" size="50" >
+        <br><br>
+        <label>student password:</label>
+        <input id="student password" name="student password" type="password" size="20">
+        <br><br>
+        <label>roll no:</label>
+        <input id="roll no" name="roll no" type="number" size="20">
+        <br><br>
+        <label>gender:</label>
+        <input id="gender" name="gender" type="radio">male
+        <input id="gender" name="gender" type="radio">female
+        <br><br>
+        <label>DOB:</label>
+        <input id="dob" name="dob" type="date" size="10">
+        <br><br>
+        </fieldset>
+        <fieldset>
+            <legend>personal interset</legend>
+            <label>email:</label>
+            <input id="email" name="email" type="email" size="50">
+            <br><br>
+            <label>mobile:</label>
+            <input id="mobile" name="mobile" type="number" size="20">
+            <br><br>
+            <label>hobbies:</label>
+            <input type="checkbox" id="reading" name="hobbies" value="sleeping">
+            <label>sleeping</label>
+            <input type="checkbox" name="hobbies" id="eating" value="eating">
+            <label>eating</label>
+            <input id="roaming" name="hobbies" type="checkbox" value="roaming">
+            <label>roaming</label>
+            <input id="chatting" name="hobbies" type="checkbox" value="chatting">
+            <label>chatting</label>
+            <input id="scrooling" name="hobbies" type="checkbox" value="reels scrooling">
+            <label>scrooling</label>
+            <br><br>
+            <label>brach:</label>
+            <select name="course">
+                <option value="">select course</option>
+                <option value="EEE">EEE</option>
+                <option value="ECE">ECE</option>
+                <option value="CIVIL">civil</option>
+                <option value="AI&ML">AI&ML</option>
+                <option value="CSE">CSE</option>
+            </select>
+            <br><br>
+            <label>skills set:</label>
+            <select multiple>
+                <option value="css">CSS</option>
+                <option value="javascript">Javascript</option>
+                <option value="python">Python</option>
+                <option value="ReactJS">ReactJS</option>
+                <option value="bootstrap">Bootsrap</option>
+            </select>
+            </fieldset>
+            <fieldset>
+                <legend>Astrolopy</legend>
+                <label>your lucky time:</label>
+                <input id="time" name="time" type="time">
+                <br><br>
+                <label>your lucky week:</label>
+                <input id="week" name="week" type="week">
+                <br><br>
+                <label>your lucky month:</label>
+                <input id="month" name="month" type="month">
+                <br><br>
+                <label>your lucky date time:</label>
+                <input id="date time" name="date time" type="datetime-local">
+                <br><br>
+                <label>your lucky color:</label>
+                <input id="color" name="color" type="color">
+            </fieldset>
+            <fieldset>
+                <legend>Document Upload</legend>
+                <label>Upload Resume:</label>
+                <input id="upload resume" name="uploa resume" type="file">
+                <br><br>
+                <label>Upload Image:</label>
+                <input id="Upload Image" name="Upload Image" type="file">
+            </fieldset>
+            <fieldset>
+                <legend>Comments</legend>
+                <label>your Comments About Ratan Sir:</label>
+                <br><br>
+                <textarea rows="4" col="500" name="comment" id="comment" placeholder="entercomments"></textarea>
+            </fieldset>
+            <input type="submit" value="register">
+            <input type="reset" value="reset">
+    </form>
+</body>    
+</html>
